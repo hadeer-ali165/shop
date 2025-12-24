@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* هنا هنضيف الخطوط اللي اتفقنا عليها لستايل Fable Pets */
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
